@@ -9,7 +9,7 @@ class MainLayout extends StatelessWidget {
 
   static const items = [
     (icon: 'assets/svg/home.svg', label: 'Home'),
-    (icon: 'assets/svg/customers.svg', label: 'Khata'),
+    (icon: 'assets/svg/customers.svg', label: 'Customers'),
     (icon: 'assets/svg/khata.svg', label: 'Khata'),
     (icon: 'assets/svg/orders.svg', label: 'Orders'),
   ];
@@ -18,9 +18,7 @@ class MainLayout extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
 
-
       bottomNavigationBar: NavigationBar(
-
         selectedIndex: _navigationShell.currentIndex,
         onDestinationSelected: _navigationShell.goBranch,
         destinations: items
@@ -33,7 +31,7 @@ class MainLayout extends StatelessWidget {
             .toList(),
       ),
 
-      body:_navigationShell,
+      body: _navigationShell,
     );
   }
 }
