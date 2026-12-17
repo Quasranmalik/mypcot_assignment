@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
+import 'package:mypcot_assignment/ui/core/themes/colors.dart';
 
 class MainLayout extends StatelessWidget {
   const MainLayout({super.key, required this._navigationShell});
@@ -17,6 +18,14 @@ class MainLayout extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {},
+        backgroundColor: AppColors.navBackground,
+        foregroundColor: Colors.white,
+        shape:const CircleBorder(),
+        child: Icon(Icons.add),
+      ),
 
       bottomNavigationBar: NavigationBar(
         selectedIndex: _navigationShell.currentIndex,
