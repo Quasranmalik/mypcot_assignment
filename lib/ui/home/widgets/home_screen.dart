@@ -22,7 +22,12 @@ class HomeScreen extends StatelessWidget {
           ),
           IconButton(
             onPressed: () {},
-            icon: SvgPicture.asset('assets/svg/trailing_icon.svg'),
+            icon: Badge.count(
+              count: 2,
+              backgroundColor: Colors.red,
+              offset: Offset(0, 1),
+              child: SvgPicture.asset('assets/svg/trailing_icon.svg'),
+            ),
           ),
           IconButton(
             onPressed: () {},
