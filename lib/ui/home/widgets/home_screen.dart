@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:gap/gap.dart';
+import 'package:mypcot_assignment/ui/home/widgets/dashboard.dart';
 import 'package:mypcot_assignment/ui/home/widgets/home_header.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -36,7 +37,7 @@ class HomeScreen extends StatelessWidget {
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 20),
         child: SingleChildScrollView(
-          child: Column(children: [Gap(20), HomeHeader()]),
+          child: Column(children: [Gap(20), HomeHeader(), Dashboard(),]),
         ),
       ),
     );
