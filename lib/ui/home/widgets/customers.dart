@@ -72,7 +72,7 @@ class Customers extends StatelessWidget {
           children: [
             Row(
               children: [
-                Text('10', style: TextStyle(fontSize: 30,fontWeight: FontWeight.bold)),
+                Text('10', style: TextStyle(fontSize: 22,fontWeight: FontWeight.bold)),
                 Text(' Active', style: TextStyle(fontSize: 12)),
               ],
             ),
