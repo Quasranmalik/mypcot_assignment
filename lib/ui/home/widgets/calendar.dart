@@ -65,6 +65,7 @@ class Calendar extends StatelessWidget {
         Gap(30),
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Column(
               children: [
